@@ -13,4 +13,3 @@ WAP to print Hello World using the C programming language.
 ```text
 Hello GitHub!
 My name is Tiasha.
-I am learning C programming.
