@@ -1,6 +1,7 @@
 #include<stdio.h>
 int main()
 {   
-     printf("Hello World");
+     printf("Hello GitHub!");
+     printf("My name is Tiasha.");
      return 0;
 }
