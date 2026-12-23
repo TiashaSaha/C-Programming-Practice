@@ -172,24 +172,24 @@ Simple Interest = 500.00
 
 ## 9. Celsius to Fahrenheit Converter
 
-WAP to convert temperature from Celsius to Fahrenheit.
+WAP to convert temparature from Celsius to Fahrenheit.
 
 **Formula:**
 
 F = (9/5 * C) + 32
 
-**Answer:** [temperature_converter.c](temperature_converter.c)
+**Answer:** [temparature_converter.c](temparature_converter.c)
 
 ### Output Terminal
 
 ```text
 === [INPUT] ===
 
-Enter temperature in Celsius: 37
+Enter temparature in Celsius: 37
 
 === [OUTPUT] ===
 
-Temperature in Fahrenheit = 98.60
+Temparature in Fahrenheit = 98.60
 ```
 
 ---
