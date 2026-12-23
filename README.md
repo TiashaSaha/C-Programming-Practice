@@ -1,9 +1,10 @@
-
 # C Programming Practice
 
 A collection of C programming exercises, concepts and beginner projects developed while learning C.
 
 ---
+
+# Level 1: C Programming Fundamentals
 
 ## 1. Hello World
 
@@ -32,19 +33,17 @@ WAP to accept two numbers from the user and display their sum.
 
 ```text
 === [INPUT] ===
-
-Enter two numbers: 25 15
+Enter two numbers: 10 20
 
 === [OUTPUT] ===
-
-Sum = 40
+Sum = 30
 ```
 
 ---
 
 ## 3. Simple Calculator
 
-WAP to perform addition, subtraction, multiplication and division using switch statements.
+WAP to perform addition, subtraction, multiplication and division using a switch statement.
 
 **Answer:** [calculator.c](calculator.c)
 
@@ -52,13 +51,11 @@ WAP to perform addition, subtraction, multiplication and division using switch s
 
 ```text
 === [INPUT] ===
-
-Enter your choice: 1
-Enter two numbers: 10 5
+Enter two numbers: 20 10
+Enter an operator (+, -, *, /): +
 
 === [OUTPUT] ===
-
-Result = 15.00
+Result = 30.00
 ```
 
 ---
@@ -73,12 +70,10 @@ WAP to check whether a given integer is even or odd.
 
 ```text
 === [INPUT] ===
-
-Enter a number: 8
+Enter a number: 7
 
 === [OUTPUT] ===
-
-8 is an Even Number.
+7 is an Odd Number.
 ```
 
 ---
@@ -93,12 +88,10 @@ WAP to check whether a given number is positive, negative or zero.
 
 ```text
 === [INPUT] ===
-
 Enter a number: -5
 
 === [OUTPUT] ===
-
-The number is Negative.
+-5 is a Negative Number.
 ```
 
 ---
@@ -113,12 +106,10 @@ WAP to accept three numbers and find the largest among them.
 
 ```text
 === [INPUT] ===
-
-Enter three numbers: 15 28 10
+Enter three numbers: 10 25 15
 
 === [OUTPUT] ===
-
-28 is the largest.
+Largest number = 25
 ```
 
 ---
@@ -133,13 +124,14 @@ WAP to exchange the values of two variables using a temporary variable.
 
 ```text
 === [INPUT] ===
-
 Enter two numbers: 10 20
 
 === [OUTPUT] ===
+Before Swapping:
+a = 10, b = 20
 
-Before swapping: 10,20
-After swapping: 20,10
+After Swapping:
+a = 20, b = 10
 ```
 
 ---
@@ -150,7 +142,7 @@ WAP to calculate simple interest using principal, rate and time.
 
 **Formula:**
 
-SI = (P * R * T) / 100
+SI = (P × R × T) / 100
 
 **Answer:** [simple_interest.c](simple_interest.c)
 
@@ -158,14 +150,12 @@ SI = (P * R * T) / 100
 
 ```text
 === [INPUT] ===
-
-Enter principal amount: 5000
-Enter rate of interest: 5
-Enter time in years: 2
+Enter Principal: 1000
+Enter Rate: 5
+Enter Time: 2
 
 === [OUTPUT] ===
-
-Simple Interest = 500.00
+Simple Interest = 100.00
 ```
 
 ---
@@ -176,7 +166,7 @@ WAP to convert temperature from Celsius to Fahrenheit.
 
 **Formula:**
 
-F = (9/5 * C) + 32
+F = (C × 9/5) + 32
 
 **Answer:** [temparature_converter.c](temparature_converter.c)
 
@@ -184,11 +174,9 @@ F = (9/5 * C) + 32
 
 ```text
 === [INPUT] ===
-
 Enter temperature in Celsius: 37
 
 === [OUTPUT] ===
-
 Temperature in Fahrenheit = 98.60
 ```
 
@@ -204,13 +192,228 @@ WAP to check whether a given year is a leap year or not.
 
 ```text
 === [INPUT] ===
-
 Enter a year: 2024
 
 === [OUTPUT] ===
-
 2024 is a Leap Year.
 ```
 
 ---
 
+# Level 2: Loops, Functions and Number Problems
+
+## 11. Multiplication Table
+
+WAP to accept a number and print its multiplication table up to 10.
+
+**Answer:** [multiplication_table.c](multiplication_table.c)
+
+### Output Terminal
+
+```text
+=== [INPUT] ===
+Enter a number: 5
+
+=== [OUTPUT] ===
+5 x 1 = 5
+5 x 2 = 10
+5 x 3 = 15
+5 x 4 = 20
+5 x 5 = 25
+5 x 6 = 30
+5 x 7 = 35
+5 x 8 = 40
+5 x 9 = 45
+5 x 10 = 50
+```
+
+---
+
+## 12. Factorial Using Recursion
+
+WAP to calculate the factorial of a number using a recursive function.
+
+**Answer:** [factorial.c](factorial.c)
+
+### Output Terminal
+
+```text
+=== [INPUT] ===
+Enter a number (0 to 20): 5
+
+=== [OUTPUT] ===
+Factorial: 120
+```
+
+---
+
+## 13. Fibonacci Series
+
+WAP to generate the Fibonacci series for a given number of terms.
+
+**Answer:** [fibonacci.c](fibonacci.c)
+
+### Output Terminal
+
+```text
+=== [INPUT] ===
+Enter number of terms (1 to 93): 10
+
+=== [OUTPUT] ===
+Fibonacci Series:
+0 1 1 2 3 5 8 13 21 34
+```
+
+---
+
+## 14. Prime Number Checker
+
+WAP to check whether a given number is a prime number or not.
+
+**Answer:** [prime_number.c](prime_number.c)
+
+### Output Terminal
+
+```text
+=== [INPUT] ===
+Enter a number: 7
+
+=== [OUTPUT] ===
+7 is a Prime Number.
+```
+
+---
+
+## 15. Reverse a Number
+
+WAP to reverse the digits of a given number.
+
+**Answer:** [reverse_number.c](reverse_number.c)
+
+### Output Terminal
+
+```text
+=== [INPUT] ===
+Enter a number: 1234
+
+=== [OUTPUT] ===
+Reversed Number = 4321
+```
+
+---
+
+## 16. Palindrome Number Checker
+
+WAP to check whether a given number is a palindrome or not.
+
+**Answer:** [palindrome_number.c](palindrome_number.c)
+
+### Output Terminal
+
+```text
+=== [INPUT] ===
+Enter a number: 121
+
+=== [OUTPUT] ===
+121 is a Palindrome Number.
+```
+
+---
+
+## 17. Armstrong Number Checker
+
+WAP to check whether a given number is an Armstrong number or not.
+
+**Answer:** [armstrong_number.c](armstrong_number.c)
+
+### Output Terminal
+
+```text
+=== [INPUT] ===
+Enter a non-negative number: 153
+
+=== [OUTPUT] ===
+153 is an Armstrong Number.
+```
+
+---
+
+## 18. Sum of Digits
+
+WAP to calculate the sum of all digits of a given number.
+
+**Answer:** [sum_of_digits.c](sum_of_digits.c)
+
+### Output Terminal
+
+```text
+=== [INPUT] ===
+Enter a number: 1234
+
+=== [OUTPUT] ===
+Sum of Digits = 10
+```
+
+---
+
+## 19. GCD and LCM Calculator
+
+WAP to calculate the GCD and LCM of two positive integers using a recursive function.
+
+**Answer:** [gcd_lcm.c](gcd_lcm.c)
+
+### Output Terminal
+
+```text
+=== [INPUT] ===
+Enter two positive integers: 12 18
+
+=== [OUTPUT] ===
+GCD of 12 and 18 = 6
+LCM of 12 and 18 = 36
+```
+
+---
+
+## 20. Perfect Number Checker
+
+WAP to check whether a given positive number is a perfect number or not.
+
+**Answer:** [perfect_number.c](perfect_number.c)
+
+### Output Terminal
+
+```text
+=== [INPUT] ===
+Enter a positive number: 28
+
+=== [OUTPUT] ===
+28 is a Perfect Number.
+```
+
+---
+
+# Concepts Covered
+
+- Basic Input and Output
+- Variables and Data Types
+- Operators and Expressions
+- Conditional Statements
+- Switch Statements
+- Loops
+- Functions
+- Recursion
+- Number-based Problems
+- Mathematical Logic
+
+---
+
+# About This Repository
+
+This repository contains my C programming practice programs, starting from basic concepts and gradually progressing towards advanced topics.
+
+Each program includes its problem statement, source code and sample output.
+
+More levels and programs will be added as I continue learning.
+
+**Author:** Tiasha Saha
