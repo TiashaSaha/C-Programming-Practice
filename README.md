@@ -138,8 +138,8 @@ Enter two numbers: 10 20
 
 === [OUTPUT] ===
 
-Before swapping: a = 10, b = 20
-After swapping: a = 20, b = 10
+Before swapping: 10,20
+After swapping: 20,10
 ```
 
 ---
